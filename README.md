@@ -2,9 +2,9 @@
 
 Companion open-source evaluation suite and lagged sample dataset for:
 
-> **"Coarse Two-Stage Fundamental Ranking Outperforms Continuous Scoring and Standalone Rolling ML in U.S. Equities (2014–2026)"**
-> *Working Paper (November 2026) — EquitAI Research*
-> Zenodo DOI: [10.5281/zenodo.24654613](https://doi.org/10.5281/zenodo.24654613) | Correspondence: `research@equitai.io`
+> **"Coarse Two-Stage Fundamental Ranking Outperforms Continuous Scoring and Standalone Rolling ML in U.S. Equities (2014–2026)"**<br>
+> *Working Paper (November 2026) — EquitAI Research*<br>
+> **Paper (PDF):** [Zenodo DOI 10.5281/zenodo.24654613](https://doi.org/10.5281/zenodo.24654613) | **Website:** [equitai.io](https://equitai.io) | **Contact:** `research@equitai.io`
 
 ---
 
