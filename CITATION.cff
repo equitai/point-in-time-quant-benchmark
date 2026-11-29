@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this benchmark suite or the 2018–2023 pre-computed score dataset, please cite it using these metadata."
+title: "Coarse Two-Stage Fundamental Ranking Outperforms Continuous Scoring and Standalone Rolling ML in U.S. Equities (2014–2026)"
+type: software
+authors:
+  - name: "EquitAI Research"
+    email: "research@equitai.io"
+    website: "https://equitai.io"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/equitai/point-in-time-quant-benchmark"
+url: "https://equitai.io"
+doi: "10.5281/zenodo.24654613"
+abstract: >-
+  Open-source point-in-time evaluation engine, statistical audit suite
+  (Newey-West HAC6 Fama-French 6-Factor regressions, Bailey and Lopez de Prado
+  Probabilistic/Deflated Sharpe Ratio, 1,000-seed Monte Carlo delisting stress
+  tests, and cryptographic commit-reveal out-of-sample ledger), plus a lagged
+  2018-2023 sample dataset of pre-computed ticker-level multi-pillar scores.
+keywords:
+  - quantitative finance
+  - point-in-time backtesting
+  - coarse ranking
+  - integer quantization
+  - deflated sharpe ratio
+  - fama-french factor model
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24654613"
+    description: "Zenodo archive DOI for the companion Working Paper"
