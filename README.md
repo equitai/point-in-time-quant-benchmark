@@ -74,7 +74,7 @@ point-in-time-quant-benchmark/
 
 ### Installation
 ```bash
-git clone [https://github.com/equitai/point-in-time-quant-benchmark.git](https://github.com/equitai/point-in-time-quant-benchmark.git)
+git clone https://github.com/equitai/point-in-time-quant-benchmark.git
 cd point-in-time-quant-benchmark
 python -m venv .venv
 source .venv/bin/activate
@@ -160,7 +160,7 @@ python run_benchmark.py --prices demo_prices_survivorship_biased.csv --rebalance
 
 ## Live Out-of-Sample Cryptographic Ledger
 
-Starting with the **December 2026** monthly rebalance, EquitAI Research publishes salted SHA-256 pre-trade roster commitments under [`ledger/`](ledger/README.md) with post-period reveals verifiable via:
+Starting with the **December 2026** monthly rebalance, EquitAI Research publishes salted SHA-256 pre-trade roster commitments under [`ledger/`](ledger/README.md) before the first trading session's market open, followed by **3-month delayed reveals** (`2026-12` revealed in `2027-03`, matching equitai.io's 3-month transparency window) verifiable via:
 
 ```bash
 python ledger/verify_ledger.py
@@ -183,6 +183,6 @@ If you use this software or sample dataset in your research, please cite:
   month        = nov,
   doi          = {10.5281/zenodo.24654613},
   note         = {Working Paper. Companion open-source benchmark suite},
-  url          = {[https://github.com/equitai/point-in-time-quant-benchmark](https://github.com/equitai/point-in-time-quant-benchmark)}
+  url          = {https://github.com/equitai/point-in-time-quant-benchmark}
 }
 ```
