@@ -1,10 +1,29 @@
 # Point-in-Time Quantitative Equity Evaluation Benchmark
 
+[![DOI](https://img.shields.io/badge/Zenodo_DOI-10.5281%2Fzenodo.24654613-blue)](https://doi.org/10.5281/zenodo.24654613)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Dataset-FFD21E)](https://huggingface.co/datasets/equitai/point-in-time-us-equity-fundamental-scores)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset_Usability_10.0-20BEFF)](https://www.kaggle.com/datasets/equitai/point-in-time-us-equity-fundamental-scores)
+[![Kaggle Starter Notebook](https://img.shields.io/badge/Kaggle-Starter_Notebook_(yfinance%20%2B%20pandas--ta)-20BEFF)](https://www.kaggle.com/code/equitai/can-you-beat-coarse-4d-ranking-starter)
+[![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%7C%20CC--BY--4.0-green)](LICENSE)
+
 Companion open-source evaluation suite and lagged sample dataset for:
 
 > **"Coarse Two-Stage Fundamental Ranking Outperforms Continuous Scoring and Standalone Rolling ML in U.S. Equities (2014–2026)"**<br>
 > *Working Paper (November 2026) — EquitAI Research*<br>
-> **Paper (PDF):** [Zenodo DOI 10.5281/zenodo.24654613](https://doi.org/10.5281/zenodo.24654613) | **Website:** [equitai.io](https://equitai.io) | **Contact:** `research@equitai.io`
+> **Paper (PDF):** [Zenodo DOI 10.5281/zenodo.24654613](https://doi.org/10.5281/zenodo.24654613) | **Research Blog:** [equitai.io](https://equitai.io/blog/coarse-fundamental-ranking-research-paper-open-source-benchmark) | **Website:** [equitai.io](https://equitai.io) | **Contact:** `research@equitai.io`
+
+---
+
+## Resources & Distribution
+
+- **Hugging Face Dataset:** https://huggingface.co/datasets/equitai/point-in-time-us-equity-fundamental-scores
+- **Kaggle Dataset (Usability 10.0):** https://www.kaggle.com/datasets/equitai/point-in-time-us-equity-fundamental-scores
+- **Kaggle Starter Notebook (`yfinance` + `pandas-ta`):** https://www.kaggle.com/code/equitai/can-you-beat-coarse-4d-ranking-starter
+- **Local / Colab Notebook:** [`notebooks/beat_the_4d_baseline_starter.ipynb`](notebooks/beat_the_4d_baseline_starter.ipynb)
+
+### Two-Track Community Challenge ("Can You Beat Coarse 4D Ranking?")
+- **Track 1 — Pure Signal Challenge (Apples-to-Apples Monthly):** Strict monthly rebalance, Top-15 equal-weight or *Let Winners Ride*, `0.20%` per side (`40 bps` round-trip) slippage, strict `t-1` lag on all technical indicators.
+- **Track 2 — Open Overlay & Daily Risk Management:** Use monthly 4D scores as the fundamental anchor and test rank exit buffers, stop-loss/take-profit rules, regime filters, weight trims, or quarterly rebalancing while applying `0.20%` per side (`40 bps` round-trip) slippage to every extra trade, holding **`15` stocks** whenever invested (no single-stock concentration), and enforcing strict `t-1` lag on all daily indicators.
 
 ---
 
@@ -54,6 +73,8 @@ point-in-time-quant-benchmark/
 ├── ledger/
 │   ├── README.md                 # Monthly salted SHA-256 commit-reveal OOS protocol (Dec 2026+)
 │   └── verify_ledger.py          # Standalone cryptographic verifier
+├── notebooks/
+│   └── beat_the_4d_baseline_starter.ipynb  # Interactive yfinance + pandas-ta Track 1 & Track 2 sandbox
 ├── scripts/
 │   └── fetch_yfinance_demo.py    # Optional yfinance helper for BYOP pipeline smoke tests ONLY
 ├── src/
