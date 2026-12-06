@@ -8,6 +8,9 @@ venv/
 env/
 .DS_Store
 demo_prices*.csv
+prices_cache.parquet
+*.parquet
+dist_staging/
 results/
 outputs/
 *.tmp
