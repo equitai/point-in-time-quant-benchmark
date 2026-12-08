@@ -25,6 +25,12 @@ Companion open-source evaluation suite and lagged sample dataset for:
 - **Track 1 — Pure Signal Challenge (Apples-to-Apples Monthly):** Strict monthly rebalance, Top-15 equal-weight or *Let Winners Ride*, `0.20%` per side (`40 bps` round-trip) slippage, strict `t-1` lag on all technical indicators.
 - **Track 2 — Open Overlay & Daily Risk Management:** Use monthly 4D scores as the fundamental anchor and test rank exit buffers, stop-loss/take-profit rules, regime filters, weight trims, or quarterly rebalancing while applying `0.20%` per side (`40 bps` round-trip) slippage to every extra trade, holding **`15` stocks** whenever invested (no single-stock concentration), and enforcing strict `t-1` lag on all daily indicators.
 
+### Data Provenance & Why Pre-Computed Scores?
+
+All 5 fundamental pillar scores (`V`, `G`, `Q`, `S`, `I`) and composite rankings (`int_4d`, `cont_4d`) are computed strictly from standardized financial statement data derived from SEC 10-K and 10-Q filings via a licensed data vendor, using strict publication lags and dynamic peer group distributions.
+
+To comply with vendor redistribution terms under CC-BY-4.0 and to protect proprietary factor weights, this open benchmark releases the lagged monthly pillar scores rather than raw accounting tables or price histories. Full methodology, ablation tests, and limitations (including as-restated filing caveats) are documented in the companion 20-page working paper on Zenodo (`10.5281/zenodo.24654613`). Because historical pre-computed scores should never be taken on faith, EquitAI also publishes a live monthly salted SHA-256 commit-reveal ledger on GitHub starting December 2026 so forward selections can be independently audited.
+
 ---
 
 ## Executive Summary (3-Minute Read)
@@ -186,6 +192,10 @@ Starting with the **December 2026** monthly rebalance, EquitAI Research publishe
 ```bash
 python ledger/verify_ledger.py
 ```
+
+### Need Live 2026 Scores via API or MCP?
+
+This open benchmark intentionally covers the lagged 2018-2023 research window. If you would like programmatic access to live 5-pillar Stock DNA summaries or SEC filing intelligence via a REST API or a Claude/Cursor MCP server, please upvote or comment in [GitHub Discussions](https://github.com/equitai/point-in-time-quant-benchmark/discussions) or reach out at `research@equitai.io`. We prioritize developer integrations directly based on community demand.
 
 ---
 
