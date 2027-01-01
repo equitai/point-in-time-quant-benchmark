@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "status": "COMMITTED",
+  "rebalance_month": "2027-01",
+  "rebalance_date": "2027-01-04",
+  "ranker": "int4d_qisg",
+  "top_n": 15,
+  "reveal_lag_months": 3,
+  "reveal_eligible_month": "2027-04",
+  "commit_timestamp_utc": "2027-01-01T05:59:24Z",
+  "sha256_hash": "8a15b34069a67f43cdfd5ae34a86a6677f58665635132c6c7fa36cb8111b2763"
+}
